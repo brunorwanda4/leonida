@@ -82,3 +82,5 @@ Thumbs.db
 
 # Your own changes to the GPU profiles (gpu-profiles.json).
 gpu-profiles.local.json
+config.bat
+node_modules
